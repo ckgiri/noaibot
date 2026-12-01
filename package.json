@@ -1,6 +1,6 @@
 {
   "name": "noaibot",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "description": "Keep AI crawlers off your site: a maintained list of 200+ AI bots, a robots.txt generator, nginx, Apache, Caddy and HAProxy rules, and a one-line blocker for Express, Next.js, Cloudflare Workers and Hono.",
   "keywords": [
     "ai",
@@ -78,5 +78,8 @@
     "tsx": "^4.19.0",
     "typescript": "^5.6.0",
     "vitest": "^2.1.0"
+  },
+  "bin": {
+    "noaibot": "dist/cli.js"
   }
 }

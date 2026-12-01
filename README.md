@@ -19,8 +19,11 @@
 
 <p>
   <a href="#installation">Installation</a> ·
+  <a href="#check-a-site">Check a site</a> ·
   <a href="#robotstxt">robots.txt</a> ·
+  <a href="#nextjs">Next.js</a> ·
   <a href="#block-at-the-server">Block at the server</a> ·
+  <a href="#legal-opt-out-tdmrep">Legal opt-out</a> ·
   <a href="#nginx-apache-caddy-haproxy">nginx, Apache, Caddy</a> ·
   <a href="#choose-what-to-block">Choose what to block</a> ·
   <a href="#watch-out">Watch out</a> ·
@@ -61,8 +64,11 @@ export function middleware(request) {
 - 📄 **robots.txt** generator, with your own rules appended
 - 🚧 **Real blocking**: robots.txt is only a request, and some bots ignore it; the middleware and server rules answer them with 403
 - 🎯 **No false alarms**: whole-token, exact-case matching, tested against real browsers, Googlebot, Bing, DuckDuckGo, Yandex, Baidu, Sogou and the link previews of Slack, X, LinkedIn, Discord, WhatsApp and Telegram
+- ⚖️ **Legal opt-out**: the W3C TDM Reservation Protocol (header, meta tag and `/.well-known/tdmrep.json`), the machine-readable opt-out EU copyright law recognises, plus `noai` and `noimageai`
+- ▲ **Next.js helpers**: `robots()` for `app/robots.ts` and `nextHeaders()` for `next.config.js`
+- 🔍 **Check any site**: `npx noaibot check example.com` shows which AI bots its robots.txt lets in, and which opt-out signals it sends
 - ⚠️ **Side effects explained**: bots whose blocking also breaks something else, like Facebook and WhatsApp link previews, carry a note
-- 📦 **Zero dependencies**: 8.4 KB minified and gzipped. Node.js 18+, edge runtimes, browsers, Deno and Bun, ESM and CommonJS, with TypeScript types
+- 📦 **Zero dependencies**: under 10 KB minified and gzipped. Node.js 18+, edge runtimes, browsers, Deno and Bun, ESM and CommonJS, with TypeScript types
 
 ## Installation
 
@@ -70,7 +76,37 @@ export function middleware(request) {
 npm install noaibot
 ```
 
-No code at all? Copy a ready-made file from [files/](files): `robots.txt`, `nginx.conf`, `.htaccess`, `Caddyfile` or `haproxy.txt`.
+No code at all? Copy a ready-made file from [files/](files): `robots.txt`, `nginx.conf`, `.htaccess`, `Caddyfile`, `haproxy.txt` or `tdmrep.json`.
+
+## Check a site
+
+```bash
+npx noaibot check nytimes.com
+```
+
+```
+AI bot check for https://nytimes.com
+
+robots.txt: found
+Blocked 41 of 209 AI bots:
+  training    16 blocked,  37 allowed
+  search      11 blocked,  37 allowed
+  assistant    9 blocked,  27 allowed
+  other        5 blocked,  67 allowed
+
+Well-known bots:
+  blocked  GPTBot               Disallow: / (its own group)
+  blocked  ClaudeBot            Disallow: / (its own group)
+  blocked  CCBot                Disallow: / (its own group)
+  …
+
+AI opt-out signals:
+  no  /.well-known/tdmrep.json
+  no  tdm-reservation header
+  no  X-Robots-Tag: noai
+```
+
+It reads robots.txt the way RFC 9309 describes (a bot's own group before `*`, the longest matching rule wins), and is also available in code as `checkSite(url)`. The command line can also print ready-made files: `npx noaibot robots`, `npx noaibot nginx` (or `apache`, `caddy`, `haproxy`) and `npx noaibot tdmrep`, each with `--only training` or `--allow GPTBot`.
 
 ## robots.txt
 
@@ -94,7 +130,31 @@ Allow: /
 Sitemap: https://example.com/sitemap.xml
 ```
 
-In Next.js, return it from `app/robots.txt/route.ts`, or let the blocker serve it (see `serveRobotsTxt` below).
+## Next.js
+
+```ts
+// app/robots.ts
+import { robots } from "noaibot";
+
+export default function () {
+  return robots({ sitemap: "https://example.com/sitemap.xml" });
+}
+```
+
+`robots()` returns the `MetadataRoute.Robots` object Next.js expects: one rule disallowing the AI bots, then your own `rules` (by default `{ userAgent: "*", allow: "/" }`).
+
+```js
+// next.config.js: send the legal opt-out headers on every page
+import { nextHeaders } from "noaibot";
+
+export default {
+  async headers() {
+    return nextHeaders({ policy: "https://example.com/ai-policy.json" });
+  },
+};
+```
+
+Add `block()` in `middleware.ts` (shown at the top) to turn away bots that ignore robots.txt.
 
 ## Block at the server
 
@@ -134,6 +194,29 @@ import { isAIBot } from "noaibot";
 isAIBot(request.headers["user-agent"]);
 // { name: "GPTBot", operator: "OpenAI", category: "training", respectsRobotsTxt: true, … } or null
 ```
+
+## Legal opt-out (TDMRep)
+
+robots.txt tells bots where not to go, but it says nothing about **rights**. EU copyright law (Article 4 of the DSM Directive) lets AI companies mine published text and data unless the rights holder has opted out **in a machine-readable way**. The W3C's [TDM Reservation Protocol](https://www.w3.org/community/reports/tdmrep/CG-FINAL-tdmrep-20240510/) (TDMRep) is the standard for that opt-out. noaibot sends it three ways:
+
+```js
+import { optOutHeaders, optOutHtml, tdmrepJson } from "noaibot";
+
+optOutHeaders();  // { "tdm-reservation": "1", "x-robots-tag": "noai, noimageai" }
+optOutHtml();     // <meta name="tdm-reservation" content="1"> and <meta name="robots" content="noai, noimageai">
+tdmrepJson();     // the body of /.well-known/tdmrep.json: [{ "location": "/", "tdm-reservation": 1 }]
+```
+
+Or let the blocker do it all:
+
+```js
+app.use(noaibot({ optOut: true, serveRobotsTxt: true }));
+// every response gets the headers, and /.well-known/tdmrep.json is served
+```
+
+Add `policy: "https://example.com/ai-policy.json"` to point to your licensing terms if you'd license AI use. `noai` and `noimageai` are not a standard, but some AI services and image sites honour them; turn them off with `noai: false`.
+
+This isn't legal advice; whether the opt-out applies to you depends on where you and the AI company are.
 
 ## nginx, Apache, Caddy, HAProxy
 
@@ -209,9 +292,13 @@ The full list with long descriptions is in [files/bots.json](files/bots.json) (a
 |---|---|
 | `robotsTxt(options?)` | A robots.txt that disallows the selected bots; `append` adds your own rules |
 | `noaibot(options?)` | Middleware for Express, Connect and Node.js http |
-| `block(request, options?)` | For fetch handlers: returns a `Response` (blocked, or robots.txt) or `undefined` |
+| `block(request, options?)` | For fetch handlers: returns a `Response` (blocked, robots.txt or tdmrep.json) or `undefined` |
 | `isAIBot(userAgent, options?)` | The matching bot, or `null` |
 | `serverRules(format, options?)` | Rules for `"nginx"`, `"apache"`, `"caddy"` or `"haproxy"` |
+| `robots(options?)` / `nextHeaders(options?)` | For Next.js `app/robots.ts` and `next.config.js` |
+| `optOutHeaders()`, `optOutMeta()`, `optOutHtml()`, `tdmrepJson()` | The legal opt-out signals; options: `policy`, `noai` |
+| `checkSite(url, options?)` | Which AI bots a site's robots.txt lets in, and its opt-out signals |
+| `parseRobots(text)` / `isAllowed(file, bot, path?)` | An RFC 9309 robots.txt parser |
 | `bots`, `select(options?)`, `categories`, `updated` | The list, filtered by your options |
 | `pattern(names)` | The regular expression source used for matching |
 
@@ -228,8 +315,9 @@ Blocker options (`noaibot` and `block`):
 |---|---|---|
 | `status` | `403` | Status code for blocked bots |
 | `message` | "AI crawlers are not allowed on this site." | Response body |
-| `allowPaths` | `["/robots.txt"]` | Paths bots may always read |
+| `allowPaths` | `["/robots.txt", "/.well-known/tdmrep.json"]` | Paths bots may always read |
 | `serveRobotsTxt` | `false` | Answer `GET /robots.txt` with the generated file (pass robots.txt options to customise it) |
+| `optOut` | `false` | Serve `/.well-known/tdmrep.json` and, in `noaibot()`, add the opt-out headers to every response |
 | `onBlock` | none | `(bot, userAgent) => void`, for logging |
 
 ## Credits

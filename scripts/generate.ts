@@ -1,7 +1,7 @@
 // Writes the ready-to-use files in files/ from data/bots.json.
 // Usage: npm run generate (after npm run update)
 import { readFileSync, writeFileSync } from "node:fs";
-import { bots, categories, robotsTxt, serverRules, updated } from "../src/index";
+import { bots, categories, robotsTxt, serverRules, tdmrepJson, updated } from "../src/index";
 
 const out = (name: string, text: string) => writeFileSync(new URL(`../files/${name}`, import.meta.url), text);
 
@@ -11,6 +11,7 @@ out("nginx.conf", serverRules("nginx"));
 out(".htaccess", serverRules("apache"));
 out("Caddyfile", serverRules("caddy"));
 out("haproxy.txt", serverRules("haproxy"));
+out("tdmrep.json", tdmrepJson());
 // The full list, with descriptions, for people and tools that want everything.
 const full = JSON.parse(readFileSync(new URL("../data/bots.json", import.meta.url), "utf8"));
 out("bots.json", JSON.stringify(full.bots, null, 2) + "\n");

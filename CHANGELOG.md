@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+- Legal opt-out: the W3C TDM Reservation Protocol as headers (`tdm-reservation`, `tdm-policy`), meta tags and `/.well-known/tdmrep.json`, plus `noai, noimageai`. `optOutHeaders()`, `optOutMeta()`, `optOutHtml()`, `tdmrepJson()`, and an `optOut` option for the blockers.
+- Next.js: `robots()` for `app/robots.ts` and `nextHeaders()` for `next.config.js`.
+- `noaibot` command: `check <url>` reports which AI bots a site lets in and its opt-out signals; `robots`, `nginx`, `apache`, `caddy`, `haproxy` and `tdmrep` print ready-made files.
+- `checkSite()`, and an RFC 9309 robots.txt parser: `parseRobots()` and `isAllowed()`.
+- `/.well-known/tdmrep.json` is now always readable by bots, like robots.txt.
+
 ## 1.0.1
 
 - README: logo and screenshot.

@@ -1,5 +1,6 @@
 import type { Bot, SelectOptions } from "./bots.js";
 import { isAIBot } from "./match.js";
+import { optOutHeaders, tdmrepJson, type OptOutOptions } from "./optout.js";
 import { robotsTxt, type RobotsOptions } from "./robots.js";
 
 export interface BlockOptions extends SelectOptions {
@@ -7,23 +8,39 @@ export interface BlockOptions extends SelectOptions {
   status?: number;
   /** Response body for blocked bots. Default: "AI crawlers are not allowed on this site." */
   message?: string;
-  /** Paths bots may always read, so they can see your robots.txt. Default: ["/robots.txt"]. */
+  /** Paths bots may always read, so they can see your rules. Default: ["/robots.txt", "/.well-known/tdmrep.json"]. */
   allowPaths?: readonly string[];
   /** Answer GET /robots.txt with the generated file. Pass robots.txt options to customise it. Default: false. */
   serveRobotsTxt?: boolean | RobotsOptions;
+  /**
+   * Send the machine-readable AI opt-out: answer GET /.well-known/tdmrep.json, and (in noaibot() middleware)
+   * add the tdm-reservation and X-Robots-Tag headers to every response. Pass options for a policy URL. Default: false.
+   */
+  optOut?: boolean | OptOutOptions;
   /** Called for every blocked request, e.g. for logging. */
   onBlock?: (bot: Bot, userAgent: string) => void;
 }
 
 const DEFAULT_MESSAGE = "AI crawlers are not allowed on this site.";
+const TDMREP = "/.well-known/tdmrep.json";
+const DEFAULT_ALLOW = ["/robots.txt", TDMREP];
 
-function robotsBody(o: BlockOptions) {
-  return robotsTxt(typeof o.serveRobotsTxt === "object" ? o.serveRobotsTxt : { categories: o.categories, allow: o.allow });
+const robotsBody = (o: BlockOptions) => robotsTxt(typeof o.serveRobotsTxt === "object" ? o.serveRobotsTxt : { categories: o.categories, allow: o.allow });
+const optOutOptions = (o: BlockOptions): OptOutOptions => (typeof o.optOut === "object" ? o.optOut : {});
+const isRead = (method: string) => method === "GET" || method === "HEAD";
+
+/** A file noaibot serves itself (robots.txt or tdmrep.json), or undefined. */
+function served(path: string, method: string, o: BlockOptions): { type: string; body: string } | undefined {
+  if (!isRead(method)) return undefined;
+  if (o.serveRobotsTxt && path === "/robots.txt") return { type: "text/plain; charset=utf-8", body: robotsBody(o) };
+  if (o.optOut && path === TDMREP) return { type: "application/json", body: tdmrepJson(optOutOptions(o)) };
+  return undefined;
 }
 
 /**
  * For fetch-style handlers: Next.js middleware, Cloudflare Workers, Hono, Deno, Bun.
- * Returns a Response to send (a block, or the robots.txt), or undefined to carry on.
+ * Returns a Response to send (a block, robots.txt or tdmrep.json), or undefined to carry on.
+ * To add the opt-out headers to your own responses, use optOutHeaders() (or nextHeaders() in next.config.js).
  *
  * ```js
  * // Next.js middleware.ts
@@ -39,10 +56,9 @@ export function block(request: Request, options: BlockOptions = {}): Response | 
   } catch {
     /* keep "/" */
   }
-  if (options.serveRobotsTxt && path === "/robots.txt" && (request.method === "GET" || request.method === "HEAD")) {
-    return new Response(request.method === "HEAD" ? null : robotsBody(options), { headers: { "content-type": "text/plain; charset=utf-8" } });
-  }
-  if ((options.allowPaths ?? ["/robots.txt"]).includes(path)) return undefined;
+  const file = served(path, request.method, options);
+  if (file) return new Response(request.method === "HEAD" ? null : file.body, { headers: { "content-type": file.type } });
+  if ((options.allowPaths ?? DEFAULT_ALLOW).includes(path)) return undefined;
   const ua = request.headers.get("user-agent") ?? "";
   const bot = isAIBot(ua, options);
   if (!bot) return undefined;
@@ -65,20 +81,23 @@ interface NodeResponse {
  * Middleware for Express, Connect, Fastify (with middie) and plain Node.js http.
  *
  * ```js
- * app.use(noaibot());
+ * app.use(noaibot({ serveRobotsTxt: true, optOut: true }));
  * ```
  */
 export function noaibot(options: BlockOptions = {}) {
+  const headers = options.optOut ? Object.entries(optOutHeaders(optOutOptions(options))) : [];
   return (req: NodeRequest, res: NodeResponse, next?: (err?: unknown) => void) => {
     const path = (req.url ?? "/").split("?")[0] || "/";
     const method = (req.method ?? "GET").toUpperCase();
-    if (options.serveRobotsTxt && path === "/robots.txt" && (method === "GET" || method === "HEAD")) {
+    for (const [k, v] of headers) res.setHeader(k, v);
+    const file = served(path, method, options);
+    if (file) {
       res.statusCode = 200;
-      res.setHeader("content-type", "text/plain; charset=utf-8");
-      res.end(method === "HEAD" ? undefined : robotsBody(options));
+      res.setHeader("content-type", file.type);
+      res.end(method === "HEAD" ? undefined : file.body);
       return;
     }
-    if (!(options.allowPaths ?? ["/robots.txt"]).includes(path)) {
+    if (!(options.allowPaths ?? DEFAULT_ALLOW).includes(path)) {
       const raw = req.headers["user-agent"];
       const ua = Array.isArray(raw) ? raw.join(" ") : (raw ?? "");
       const bot = isAIBot(ua, options);
