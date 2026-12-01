@@ -1,6 +1,11 @@
 <div align="center">
 
-<h1>noaibot</h1>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/noaibot/main/docs/noaibot-logo-dark.png">
+    <img src="https://raw.githubusercontent.com/ckgiri/noaibot/main/docs/noaibot-logo.png" alt="noaibot" width="300">
+  </picture>
+</h1>
 
 <h3>Keep AI crawlers off your site, in one line.</h3>
 
@@ -41,6 +46,13 @@ export function middleware(request) {
   return block(request) ?? NextResponse.next();
 }
 ```
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ckgiri/noaibot/main/docs/noaibot-preview-dark.png">
+    <img src="https://raw.githubusercontent.com/ckgiri/noaibot/main/docs/noaibot-preview.png" alt="The one-line noaibot middleware and the robots.txt it serves, next to a request log: GPTBot, ClaudeBot, CCBot, Bytespider and PerplexityBot get 403, while Chrome, Googlebot and Safari on iPhone get 200." width="100%">
+  </picture>
+</p>
 
 ## ✨ Features
 
