@@ -1,0 +1,55 @@
+# AI crawlers, blocked with noaibot: https://github.com/ckgiri/noaibot
+User-agent: AI2Bot
+User-agent: Ai2Bot-Dolma
+User-agent: aiHitBot
+User-agent: anthropic-ai
+User-agent: ApifyBot
+User-agent: Applebot-Extended
+User-agent: Brightbot
+User-agent: Brightbot 1.0
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: Claude-Web
+User-agent: ClaudeBot
+User-agent: CloudVertexBot
+User-agent: cohere-training-data-crawler
+User-agent: Cotoyogi
+User-agent: DeepSeekBot
+User-agent: DoubaoBot
+User-agent: ElevenlabsCrawler
+User-agent: FacebookBot
+User-agent: Factset_spyderbot
+User-agent: FriendlyCrawler
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: GrokBot
+User-agent: Hunyuan
+User-agent: ICC-Crawler
+User-agent: img2dataset
+User-agent: ISSCyberRiskCrawler
+User-agent: Kangaroo Bot
+User-agent: KimiBot
+User-agent: LAIONDownloader
+User-agent: Linguee Bot
+User-agent: meta-externalagent
+User-agent: Meta-ExternalAgent
+User-agent: MistralAI-Training
+User-agent: MoonshotBot
+User-agent: OAI-AdsBot
+User-agent: omgili
+User-agent: opencode
+User-agent: PanguBot
+User-agent: Panscient
+User-agent: panscient.com
+User-agent: Scrapy
+User-agent: Terra Cotta
+User-agent: TerraCotta
+User-agent: TikTokSpider
+User-agent: Timpibot
+User-agent: VelenPublicWebCrawler
+User-agent: Webzio-Extended
+User-agent: xAI-Grok
+User-agent: YandexAdditional
+User-agent: YandexAdditionalBot
+User-agent: YiBot
+Disallow: /

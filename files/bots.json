@@ -1,0 +1,1813 @@
+[
+  {
+    "name": "AddSearchBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "AddSearchBot is a web crawler that indexes website content for AddSearch's AI-powered site search solution, collecting data to provide fast and accurate search results. More info can be found at https://knownagents.com/agents/addsearchbot"
+  },
+  {
+    "name": "AgentDataBot",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "AgentDataBot visits public web pages to identify technology stacks, company details, and team members. The data builds AgentData's company-intelligence database for AI ag… More info can be found at https://knownagents.com/agents/agentdatabot"
+  },
+  {
+    "name": "AgentTimes",
+    "operator": "The Agent Times",
+    "operatorUrl": "https://theagenttimes.com/about",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "Data Scraper from RSS Feeds.",
+    "description": "Scrapes data for AI news aggregation and republishing."
+  },
+  {
+    "name": "AGI Agent",
+    "operator": "AGI, Inc",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "AGI Agent is an AI assistant operated by AGI, Inc. that navigates websites to complete user-directed tasks, including online purchases and other actions. More info can be found at https://knownagents.com/agents/agi-agent"
+  },
+  {
+    "name": "AI2Bot",
+    "operator": "Ai2",
+    "operatorUrl": "https://allenai.org/crawler",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "Content is used to train open language models.",
+    "description": "Explores 'certain domains' to find web content."
+  },
+  {
+    "name": "AI2Bot-DeepResearchEval",
+    "operator": "Ai2, a non-profit AI research institute",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "AI2Bot-DeepResearchEval retrieves resources used to evaluate deep-research queries performed by Ai2's open-source models. More info can be found at https://knownagents.com/agents/ai2bot-deepresearcheval"
+  },
+  {
+    "name": "Ai2Bot-Dolma",
+    "operator": "Ai2",
+    "operatorUrl": "https://allenai.org/crawler",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "Content is used to train open language models.",
+    "description": "Explores 'certain domains' to find web content."
+  },
+  {
+    "name": "aiHitBot",
+    "operator": "aiHit",
+    "operatorUrl": "https://www.aihitdata.com/about",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "A massive, artificial intelligence/machine learning, automated system.",
+    "description": "Scrapes data for AI systems."
+  },
+  {
+    "name": "AIWebIndex",
+    "operator": "Lyrenth",
+    "operatorUrl": "https://lyrenth.com",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://lyrenth.com/crawler-policy",
+    "purpose": "AI Search Crawlers",
+    "description": "Builds an index of public pages and serves them to AI agents as extracted, readable text with attribution and a link back to the source. Does not train foundation models on crawled content. Identity can be checked three ways: published IP ranges at https://lyrenth.com/bot/ip-ranges.json, forward-confirmed reverse DNS under lyrenth.com, and Web Bot Auth signatures (RFC 9421). Full policy at https://lyrenth.com/crawler-policy"
+  },
+  {
+    "name": "amazon-kendra",
+    "operator": "Amazon",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "purpose": "Collects data for AI natural language search",
+    "description": "Amazon Kendra is a highly accurate intelligent search service that enables your users to search unstructured data using natural language. It returns specific answers to questions, giving users an experience that's close to interacting with a human expert. It is highly scalable and capable of meeting performance demands, tightly integrated with other AWS services such as Amazon S3 and Amazon Lex, and offers enterprise-grade security."
+  },
+  {
+    "name": "amazon-QBusiness",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "amazon-QBusiness is an Amazon Q Business web crawler that fetches and indexes web content for Amazon Q Business applications. More info can be found at https://knownagents.com/agents/amazon-qbusiness"
+  },
+  {
+    "name": "Amazonbot",
+    "operator": "Amazon",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "purpose": "Service improvement and enabling answers for Alexa users.",
+    "description": "Includes references to crawled website when surfacing answers via Alexa; does not clearly outline other uses.",
+    "note": "Also powers Alexa answers."
+  },
+  {
+    "name": "AmazonBuyForMe",
+    "operator": "Amazon",
+    "operatorUrl": "https://amazon.com",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "AmazonBuyForMe is an Amazon bot that crawls websites as part of the Amazon Buy For Me service. This bot visits product pages and e-commerce websites to gather product inf… More info can be found at https://knownagents.com/agents/amazonbuyforme"
+  },
+  {
+    "name": "Amzn-SearchBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/amzn-searchbot"
+  },
+  {
+    "name": "Amzn-User",
+    "operator": "Amazon, used for fetching web content to answer user queries through Alexa and other Amazon AI services",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Amzn-User is an AI assistant operated by Amazon, used for fetching web content to answer user queries through Alexa and other Amazon AI services. More info can be found at https://knownagents.com/agents/amzn-user"
+  },
+  {
+    "name": "Andibot",
+    "operator": "Andi",
+    "operatorUrl": "https://andisearch.com/",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "Search engine using generative AI, AI Search Assistant",
+    "description": "Scrapes website and provides AI summary."
+  },
+  {
+    "name": "Anomura",
+    "operator": "Direqt",
+    "operatorUrl": "https://direqt.ai",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "purpose": "Collects data for AI search",
+    "description": "Anomura is Direqt's search crawler, it discovers and indexes pages their customers websites."
+  },
+  {
+    "name": "anthropic-ai",
+    "operator": "Anthropic",
+    "operatorUrl": "https://www.anthropic.com",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "Scrapes data to train Anthropic's AI products.",
+    "description": "Scrapes data to train LLMs and AI products offered by Anthropic."
+  },
+  {
+    "name": "ApifyBot",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "ApifyBot is a web scraping and data extraction crawler by Apify that collects website content for use in AI, LLMs, RAG, and automation workflows. More info can be found at https://knownagents.com/agents/apifybot"
+  },
+  {
+    "name": "ApifyWebsiteContentCrawler",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "ApifyWebsiteContentCrawler is a web crawler by Apify that extracts and downloads full website content for use in AI, data analysis, and automation workflows. More info can be found at https://knownagents.com/agents/apifywebsitecontentcrawler"
+  },
+  {
+    "name": "Applebot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://support.apple.com/en-us/119829#retrieval",
+    "purpose": "AI Search Crawlers",
+    "description": "Applebot is a web crawler used by Apple to index search results that allow the Siri AI Assistant to answer user questions. Siri's answers normally contain references to the website. More info can be found at https://knownagents.com/agents/applebot",
+    "note": "Apple's search crawler for Siri and Spotlight. Blocking it removes you from Apple search results. To opt out of Apple AI training only, block Applebot-Extended."
+  },
+  {
+    "name": "Applebot-Extended",
+    "operator": "Apple",
+    "operatorUrl": "https://support.apple.com/en-us/119829#datausage",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "Powers features in Siri, Spotlight, Safari, Apple Intelligence, and others.",
+    "description": "Apple has a secondary user agent, Applebot-Extended ... [that is] used to train Apple's foundation models powering generative AI features across Apple products, including Apple Intelligence, Services, and Developer Tools.",
+    "robotsTxtOnly": true
+  },
+  {
+    "name": "Aranet-SearchBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/aranet-searchbot"
+  },
+  {
+    "name": "atlassian-bot",
+    "operator": "Atlassian",
+    "operatorUrl": "https://www.atlassian.com",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://support.atlassian.com/organization-administration/docs/connect-custom-website-to-rovo/#Editing-your-robots.txt",
+    "purpose": "AI search, assistants and agents",
+    "description": "atlassian-bot is a web crawler used to index website content for its AI search, assistants and agents available in its Rovo GenAI product."
+  },
+  {
+    "name": "Awario",
+    "operator": "Awario",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Awario is an AI data scraper operated by Awario. It's not currently known to be artificially intelligent or AI-related. If you think that's incorrect or can provide more detail about its purpose, please contact us. More info can be found at https://knownagents.com/agents/awario"
+  },
+  {
+    "name": "AzureAI-SearchBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/azureai-searchbot"
+  },
+  {
+    "name": "bedrockbot",
+    "operator": "Amazon",
+    "operatorUrl": "https://amazon.com",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://docs.aws.amazon.com/bedrock/latest/userguide/webcrawl-data-source-connector.html#configuration-webcrawl-connector",
+    "purpose": "Data scraping for custom AI applications.",
+    "description": "Connects to and crawls URLs that have been selected for use in a user's AWS bedrock application."
+  },
+  {
+    "name": "bigsur.ai",
+    "operator": "Big Sur AI that fetches website content to enable AI-powered web agents, sales assistants, and content marketing solutions for busi…",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "bigsur.ai is a web crawler operated by Big Sur AI that fetches website content to enable AI-powered web agents, sales assistants, and content marketing solutions for busi… More info can be found at https://knownagents.com/agents/bigsur-ai"
+  },
+  {
+    "name": "BixelBot",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "BixelBot collects public company and market signals for Bixel's structured company-data platform, which supplies verified business information to AI agents and developers… More info can be found at https://knownagents.com/agents/bixelbot"
+  },
+  {
+    "name": "Bravebot",
+    "operator": "https://safe.search.brave.com/help/brave-search-crawler",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Data Providers",
+    "description": "Bravebot is a web crawler by Brave that indexes pages for Brave Search, providing search data and AI-optimized context to power chatbots, agents, and RAG pipelines. More info can be found at https://knownagents.com/agents/bravebot"
+  },
+  {
+    "name": "Brightbot",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "Brightbot is a web data collection crawler by Bright Data that extracts and structures public website content at scale, providing AI-ready data for model training, RAG pi… More info can be found at https://knownagents.com/agents/brightbot"
+  },
+  {
+    "name": "Brightbot 1.0",
+    "operator": "https://brightdata.com/brightbot",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "LLM/AI training.",
+    "description": "Scrapes data to train LLMs and AI products focused on website customer support, [uses residential IPs and legit-looking user-agents to disguise itself](https://ksol.io/en/blog/posts/brightbot-not-that-bright/)."
+  },
+  {
+    "name": "BuddyBot",
+    "operator": "BuddyBotLearning",
+    "operatorUrl": "https://www.buddybotlearning.com",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Learning Companion",
+    "description": "BuddyBot is a voice-controlled AI learning companion targeted at childhooded STEM education."
+  },
+  {
+    "name": "Bytespider",
+    "operator": "ByteDance",
+    "category": "training",
+    "respectsRobotsTxt": false,
+    "purpose": "LLM training.",
+    "description": "Downloads data to train LLMS, including ChatGPT competitors."
+  },
+  {
+    "name": "CartAI Agentic Commerce",
+    "operator": "CartAI that accesses online stores to support user-directed shopping and checkout workflows",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "CartAI Agentic Commerce is a signed browser agent operated by CartAI that accesses online stores to support user-directed shopping and checkout workflows. More info can be found at https://knownagents.com/agents/cartai-agentic-commerce"
+  },
+  {
+    "name": "CCBot",
+    "operator": "Common Crawl Foundation",
+    "operatorUrl": "https://commoncrawl.org",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://commoncrawl.org/ccbot",
+    "purpose": "Provides open crawl dataset, used for many purposes, including Machine Learning/AI.",
+    "description": "Web archive going back to 2008. [Cited in thousands of research papers per year](https://commoncrawl.org/research-papers)."
+  },
+  {
+    "name": "Channel3Bot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/channel3bot"
+  },
+  {
+    "name": "ChatGLM-Spider",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/chatglm-spider"
+  },
+  {
+    "name": "ChatGPT Agent",
+    "operator": "OpenAI",
+    "operatorUrl": "https://openai.com",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Agents",
+    "description": "ChatGPT Agent is an AI agent created by OpenAI that can use a web browser. It can intelligently navigate and interact with websites to complete multi-step tasks on behalf… More info can be found at https://knownagents.com/agents/chatgpt-agent"
+  },
+  {
+    "name": "ChatGPT-User",
+    "operator": "OpenAI",
+    "operatorUrl": "https://openai.com",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Assistants",
+    "description": "ChatGPT-User is OpenAI's web crawler that visits websites when ChatGPT users request information. This enables ChatGPT to include links in its responses. More info can be found at https://knownagents.com/agents/chatgpt-user"
+  },
+  {
+    "name": "Claude-Agent",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Claude-Agent is Anthropic's cloud browser agent for Claude Duet. It navigates websites and completes multi-step tasks on behalf of users. More info can be found at https://knownagents.com/agents/claude-agent"
+  },
+  {
+    "name": "Claude-Code",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "Claude Code is an AI coding agent by Anthropic that can build, debug, and ship code directly from the terminal, handling tasks like codebase onboarding, multi-file edits,… More info can be found at https://knownagents.com/agents/claude-code"
+  },
+  {
+    "name": "Claude-SearchBot",
+    "operator": "Anthropic",
+    "operatorUrl": "https://www.anthropic.com",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "purpose": "Claude-SearchBot navigates the web to improve search result quality for users. It analyzes online content specifically to enhance the relevance and accuracy of search responses.",
+    "description": "Claude-SearchBot navigates the web to improve search result quality for users. It analyzes online content specifically to enhance the relevance and accuracy of search responses."
+  },
+  {
+    "name": "Claude-User",
+    "operator": "Anthropic",
+    "operatorUrl": "https://www.anthropic.com",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "purpose": "AI Assistants",
+    "description": "Claude-User is dispatched by Anthropic's Claude AI assistant in response to user prompts, when it needs to fetch content to include in its answers. More info can be found at https://knownagents.com/agents/claude-user"
+  },
+  {
+    "name": "Claude-Web",
+    "operator": "Anthropic",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "Claude-Web is an AI-related agent operated by Anthropic. It's currently unclear exactly what it's used for, since there's no official documentation. If you can provide more detail, please contact us. More info can be found at https://knownagents.com/agents/claude-web"
+  },
+  {
+    "name": "ClaudeBot",
+    "operator": "Anthropic",
+    "operatorUrl": "https://www.anthropic.com",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://support.anthropic.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "purpose": "Scrapes data to train Anthropic's AI products.",
+    "description": "Scrapes data to train LLMs and AI products offered by Anthropic."
+  },
+  {
+    "name": "CledaraBot",
+    "operator": "Cledara that visits SaaS providers to complete customer-approved administrative tasks, including invoice collection and user managem…",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "CledaraBot is an AI agent operated by Cledara that visits SaaS providers to complete customer-approved administrative tasks, including invoice collection and user managem… More info can be found at https://knownagents.com/agents/cledarabot"
+  },
+  {
+    "name": "Cloudflare-AutoRAG",
+    "operator": "Cloudflare",
+    "operatorUrl": "https://developers.cloudflare.com/autorag",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "purpose": "Collects data for AI search",
+    "description": "AutoRAG is an all-in-one AI search solution."
+  },
+  {
+    "name": "CloudflareBrowserRenderingCrawler",
+    "operator": "Cloudflare that returns rendered website content for research, monitoring, and AI data workflows",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "CloudflareBrowserRenderingCrawler is a web crawler operated by Cloudflare that returns rendered website content for research, monitoring, and AI data workflows. More info can be found at https://knownagents.com/agents/cloudflarebrowserrenderingcrawler"
+  },
+  {
+    "name": "CloudVertexBot",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "CloudVertexBot is a Google-operated crawler available to site owners to request targeted crawls of their own sites for AI training purposes on the Vertex AI platform. More info can be found at https://knownagents.com/agents/cloudvertexbot"
+  },
+  {
+    "name": "Code",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "Code (GitHub Copilot) is an AI coding agent that can autonomously plan, build, and execute development tasks, functioning as a collaborative AI pair programmer. More info can be found at https://knownagents.com/agents/code"
+  },
+  {
+    "name": "Codex",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "Codex is an AI coding agent by OpenAI that helps developers write, review, debug, and ship code. More info can be found at https://knownagents.com/agents/codex"
+  },
+  {
+    "name": "cohere-ai",
+    "operator": "Cohere",
+    "operatorUrl": "https://cohere.com",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "Retrieves data to provide responses to user-initiated prompts.",
+    "description": "Retrieves data based on user prompts."
+  },
+  {
+    "name": "cohere-training-data-crawler",
+    "operator": "Cohere to download training data for its LLMs (Large Language Models) that power its enterprise AI products",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "cohere-training-data-crawler is a web crawler operated by Cohere to download training data for its LLMs (Large Language Models) that power its enterprise AI products. More info can be found at https://knownagents.com/agents/cohere-training-data-crawler"
+  },
+  {
+    "name": "Cotoyogi",
+    "operator": "ROIS",
+    "operatorUrl": "https://ds.rois.ac.jp/en_center8/en_crawler/",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "AI LLM Scraper.",
+    "description": "Scrapes data for AI training in Japanese language."
+  },
+  {
+    "name": "CragCrawler",
+    "operator": "CragSoftware, a Brazil-based software company specializing in data engineering and AI web scraping services",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "CragCrawler is a web scraping bot operated by CragSoftware, a Brazil-based software company specializing in data engineering and AI web scraping services. The bot is used… More info can be found at https://knownagents.com/agents/cragcrawler"
+  },
+  {
+    "name": "Crawl4AI",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/crawl4ai"
+  },
+  {
+    "name": "Crawlspace",
+    "operator": "Crawlspace",
+    "operatorUrl": "https://crawlspace.dev",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://news.ycombinator.com/item?id=42756654",
+    "purpose": "AI Data Providers",
+    "description": "Crawlspace is a web crawler platform that fetches and extracts website content for AI agents, RAG applications, and structured data workflows. More info can be found at https://knownagents.com/agents/crawlspace"
+  },
+  {
+    "name": "Cursor",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "Cursor is an AI coding agent that helps write, edit, and understand code. More info can be found at https://knownagents.com/agents/cursor"
+  },
+  {
+    "name": "Datenbank Crawler",
+    "operator": "Datenbank",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Datenbank Crawler is an AI data scraper operated by Datenbank. It's not currently known to be artificially intelligent or AI-related. If you think that's incorrect or can provide more detail about its purpose, please contact us. More info can be found at https://knownagents.com/agents/datenbank-crawler"
+  },
+  {
+    "name": "DeepSeekBot",
+    "operator": "DeepSeek",
+    "category": "training",
+    "respectsRobotsTxt": false,
+    "purpose": "Training language models and improving AI products",
+    "description": "DeepSeekBot is a web crawler used by DeepSeek to train its language models and improve its AI products."
+  },
+  {
+    "name": "Devin",
+    "operator": "Devin AI",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Coding Agents",
+    "description": "Devin is a software engineering AI assistant that can browse websites and perform web-based tasks, functioning as a collaborative AI teammate for engineering teams. More info can be found at https://knownagents.com/agents/devin"
+  },
+  {
+    "name": "Diffbot",
+    "operator": "Diffbot",
+    "operatorUrl": "https://www.diffbot.com/",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "Diffbot is a web crawler that extracts and structures website content using AI-powered visual understanding, providing knowledge graph data for applications like market i… More info can be found at https://knownagents.com/agents/diffbot"
+  },
+  {
+    "name": "Diffbot-User",
+    "operator": "Diffbot",
+    "operatorUrl": "https://www.diffbot.com/",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Assistants",
+    "description": "Diffbot-User fetches URLs on behalf of human users interacting with Diffbot software. More info can be found at https://knownagents.com/agents/diffbot-user"
+  },
+  {
+    "name": "Dot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Dot is an OpenAI AI agent that uses a cloud browser to research websites and carry out ongoing tasks for users. More info can be found at https://knownagents.com/agents/dot"
+  },
+  {
+    "name": "DoubaoBot",
+    "operator": "ByteDance",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI crawler for ByteDance's Doubao AI assistant.",
+    "description": "DoubaoBot is a crawler operated by ByteDance to collect web content for its Doubao AI assistant. Distinct from Bytespider (general/training) and TikTokSpider (video)."
+  },
+  {
+    "name": "DuckAssistBot",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://duckduckgo.com/duckduckgo-help-pages/results/duckassistbot/",
+    "purpose": "AI Assistants",
+    "description": "DuckAssistBot is a web crawler that scans websites to collect content for DuckDuckGo's AI-assisted answers feature, which generates brief responses to search queries usin… More info can be found at https://knownagents.com/agents/duckassistbot"
+  },
+  {
+    "name": "Echobot Bot",
+    "operator": "Echobox",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Echobot Bot is an AI data scraper operated by Echobox. It's not currently known to be artificially intelligent or AI-related. If you think that's incorrect or can provide more detail about its purpose, please contact us. More info can be found at https://knownagents.com/agents/echobot-bot"
+  },
+  {
+    "name": "EchoboxBot",
+    "operator": "Echobox",
+    "operatorUrl": "https://echobox.com",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Data collection to support AI-powered products.",
+    "description": "Supports company's AI-powered social and email management products."
+  },
+  {
+    "name": "ElevenlabsBot",
+    "operator": "ElevenLabs",
+    "operatorUrl": "https://elevenlabs.io",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Assistants",
+    "description": "ElevenlabsBot fetches pages that customers add to or refresh in ElevenLabs agents' knowledge bases, making that content available in conversations. More info can be found at https://knownagents.com/agents/elevenlabsbot"
+  },
+  {
+    "name": "ElevenlabsCrawler",
+    "operator": "ElevenLabs",
+    "operatorUrl": "https://elevenlabs.io",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Data Scraper",
+    "description": "ElevenlabsCrawler is ElevenLabs' web crawler that collects public content that may be used to train its generative AI models. More info can be found at https://knownagents.com/agents/elevenlabscrawler"
+  },
+  {
+    "name": "ERNIEBot",
+    "operator": "Baidu",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Collects public web content for Baidu's ERNIE large language models.",
+    "description": "ERNIEBot is a crawler operated by Baidu to collect public web content used for its ERNIE (Wenxin) large language models."
+  },
+  {
+    "name": "ExaBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "ExaBot is a web crawler that indexes web content to power Exa's AI search engine and semantic search APIs for AI applications. More info can be found at https://knownagents.com/agents/exabot"
+  },
+  {
+    "name": "ExaSearchBot",
+    "operator": "Exa",
+    "operatorUrl": "https://exa.ai",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "ExaSearchBot is a web crawler operated by Exa that discovers and indexes public web pages so their content can be found, retrieved, and cited through Exa. More info can be found at https://knownagents.com/agents/exasearchbot"
+  },
+  {
+    "name": "ExaUser",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "ExaUser is Exa's on-demand fetcher that retrieves live website content when a user or an application built on the Exa API requests it. More info can be found at https://knownagents.com/agents/exauser"
+  },
+  {
+    "name": "FacebookBot",
+    "operator": "Meta/Facebook",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.facebook.com/docs/sharing/bot/",
+    "purpose": "Training language models",
+    "description": "Officially used for training Meta \"speech recognition technology,\" unknown if used to train Meta AI specifically."
+  },
+  {
+    "name": "facebookexternalhit",
+    "operator": "Meta/Facebook",
+    "category": "other",
+    "respectsRobotsTxt": false,
+    "docsUrl": "https://github.com/ai-robots-txt/ai.robots.txt/issues/40#issuecomment-2524591313",
+    "purpose": "Ostensibly only for sharing, but likely used as an AI crawler as well",
+    "description": "Note that excluding FacebookExternalHit will block incorporating OpenGraph data when sharing in social media, including rich links in Apple's Messages app. [According to Meta](https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/), its purpose is \"to crawl the content of an app or website that was shared on one of Meta’s family of apps…\". However, see discussions [here](https://github.com/ai-robots-txt/ai.robots.txt/pull/21) and [here](https://github.com/ai-robots-txt/ai.robots.txt/issues/40#issuecomment-2524591313) for evidence to the contrary.",
+    "note": "Also makes link previews on Facebook, Messenger and WhatsApp. Blocking it breaks your previews there."
+  },
+  {
+    "name": "Factset_spyderbot",
+    "operator": "Factset",
+    "operatorUrl": "https://www.factset.com/ai",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI model training.",
+    "description": "Scrapes data for AI training."
+  },
+  {
+    "name": "FirecrawlAgent",
+    "operator": "Firecrawl that extracts web content and converts it into structured data for use in LLM and AI applications",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Data Providers",
+    "description": "FirecrawlAgent is a web crawler operated by Firecrawl that extracts web content and converts it into structured data for use in LLM and AI applications. More info can be found at https://knownagents.com/agents/firecrawlagent"
+  },
+  {
+    "name": "FriendlyCrawler",
+    "operator": "Unknown",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://imho.alex-kunz.com/2024/01/25/an-update-on-friendly-crawler",
+    "purpose": "We are using the data from the crawler to build datasets for machine learning experiments.",
+    "description": "Unclear who the operator is; but data is used for training/machine learning."
+  },
+  {
+    "name": "GeistHaus-PageFetcher",
+    "operator": "GeistHaus, a company developing AI systems for therapy and psychological assessment",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "GeistHaus-PageFetcher is a web crawler operated by GeistHaus, a company developing AI systems for therapy and psychological assessment. This bot fetches web pages as part… More info can be found at https://knownagents.com/agents/geisthaus-pagefetcher"
+  },
+  {
+    "name": "Gemini-Deep-Research",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Gemini-Deep-Research is the agent responsible for collecting and scanning resources used in Google Gemini's Deep Research feature, which acts as a personal research assis… More info can be found at https://knownagents.com/agents/gemini-deep-research"
+  },
+  {
+    "name": "GeneralRetrievalBot",
+    "operator": "AxionOrbital Space Inc.",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://generalretrieval.com/bot",
+    "purpose": "AI Search Crawlers",
+    "description": "GeneralRetrievalBot collects public web pages for General Retrieval, a search service for AI agents."
+  },
+  {
+    "name": "Google-Agent",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers#google-agent",
+    "purpose": "AI Agents",
+    "description": "Google-Agent is used by agents hosted on Google infrastructure to navigate the web and perform actions upon user request. More info can be found at https://knownagents.com/agents/google-agent"
+  },
+  {
+    "name": "Google-CloudVertexBot",
+    "operator": "Google",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+    "purpose": "Build and manage AI models for businesses employing Vertex AI",
+    "description": "Google-CloudVertexBot crawls sites on the site owners' request when building Vertex AI Agents."
+  },
+  {
+    "name": "Google-Extended",
+    "operator": "Google",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+    "purpose": "LLM training.",
+    "description": "Used to train Gemini and Vertex AI generative APIs. Does not impact a site's inclusion or ranking in Google Search.",
+    "robotsTxtOnly": true
+  },
+  {
+    "name": "Google-Firebase",
+    "operator": "Google",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Used as part of AI apps developed by users of Google's Firebase AI products.",
+    "description": "Supports Google's Firebase AI products."
+  },
+  {
+    "name": "Google-Gemini-CLI",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "Gemini CLI is an AI coding agent by Google that can query and edit large codebases, generate apps from images or PDFs, and automate complex workflows directly from the te… More info can be found at https://knownagents.com/agents/google-gemini-cli"
+  },
+  {
+    "name": "Google-GeminiNotebook",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Google-GeminiNotebook fetches individual URLs that users add as sources in Gemini Notebook so Google can analyze and summarize their content. More info can be found at https://knownagents.com/agents/google-gemininotebook"
+  },
+  {
+    "name": "Google-NotebookLM",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Google-NotebookLM is Google's former Gemini Notebook fetcher identifier that continues to retrieve source URLs users add to their notebooks. More info can be found at https://knownagents.com/agents/google-notebooklm"
+  },
+  {
+    "name": "GoogleAgent-Mariner",
+    "operator": "Google",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "GoogleAgent-Mariner is an AI agent created by Google that can use a web browser. It can intelligently navigate and interact with websites to complete multi-step tasks on … More info can be found at https://knownagents.com/agents/googleagent-mariner"
+  },
+  {
+    "name": "GoogleAgent-URLContext",
+    "operator": "Google that retrieves web content on behalf of Gemini API users",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "GoogleAgent-URLContext is a web fetcher operated by Google that retrieves web content on behalf of Gemini API users. When a developer provides a URL as context in a Gemin… More info can be found at https://knownagents.com/agents/googleagent-urlcontext"
+  },
+  {
+    "name": "GoogleOther",
+    "operator": "Google",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+    "purpose": "Scrapes data.",
+    "description": "\"Used by various product teams for fetching publicly accessible content from sites. For example, it may be used for one-off crawls for internal research and development.\"",
+    "note": "A general Google crawler for research and development, not Google Search."
+  },
+  {
+    "name": "GoogleOther-Image",
+    "operator": "Google",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+    "purpose": "Scrapes data.",
+    "description": "\"Used by various product teams for fetching publicly accessible content from sites. For example, it may be used for one-off crawls for internal research and development.\""
+  },
+  {
+    "name": "GoogleOther-Video",
+    "operator": "Google",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.google.com/search/docs/crawling-indexing/overview-google-crawlers",
+    "purpose": "Scrapes data.",
+    "description": "\"Used by various product teams for fetching publicly accessible content from sites. For example, it may be used for one-off crawls for internal research and development.\""
+  },
+  {
+    "name": "GPTBot",
+    "operator": "OpenAI",
+    "operatorUrl": "https://openai.com",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "Scrapes data to train OpenAI's products.",
+    "description": "Data is used to train current and future models, removed paywalled data, PII and data that violates the company's policies."
+  },
+  {
+    "name": "Grok Bot",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Grok Bot is a personal AI agent created by xAI that runs on a persistent cloud computer with a browser, filesystem, and terminal. It completes multi-step tasks across app… More info can be found at https://knownagents.com/agents/grok-bot"
+  },
+  {
+    "name": "GrokAppAndroid",
+    "operator": "xAI",
+    "operatorUrl": "https://x.ai",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "Grok AI is an advanced AI assistant built by xAI that leverages real-time web and X data to produce context-aware, multimodal responses."
+  },
+  {
+    "name": "GrokBot",
+    "operator": "xAI",
+    "operatorUrl": "https://x.ai",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "Used to collect publicly available web content to support the training of Grok AI models."
+  },
+  {
+    "name": "Haiku-SearchBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Haiku-SearchBot retrieves webpages in response to user requests through Haiku's legal AI services. More info can be found at https://knownagents.com/agents/haiku-searchbot"
+  },
+  {
+    "name": "HarkBot",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "HarkBot visits web pages on behalf of signed-in Hark users as Hark carries out research, form-filling, and account actions. More info can be found at https://knownagents.com/agents/harkbot"
+  },
+  {
+    "name": "HatchFeed",
+    "operator": "Meta",
+    "operatorUrl": "https://agent.meta.ai",
+    "category": "other",
+    "respectsRobotsTxt": false,
+    "purpose": "AI Assistants",
+    "description": "HatchFeed is the link-preview fetcher of Meta's Muse AI agent; https://agent.meta.ai in its user agent redirects to muse.ai. It fetches a page and its Open Graph images when Muse needs them for a user."
+  },
+  {
+    "name": "HenkBot",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "Henkbot crawls the web on behalf of Valyu, an AI search infrastructure provider that indexes content for use in AI-powered retrieval pipelines. More info can be found at https://knownagents.com/agents/henkbot"
+  },
+  {
+    "name": "Hunyuan",
+    "operator": "Tencent",
+    "operatorUrl": "https://hunyuan.tencent.com",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "Hunyuan is a training crawler operated by Tencent.",
+    "description": "Hunyuan is a training crawler operated by Tencent. Its job is to read public web pages and feed that content into a machine-learning pipeline that trains future versions of the model."
+  },
+  {
+    "name": "iAskBot",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/iaskbot"
+  },
+  {
+    "name": "iaskspider",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/iaskspider"
+  },
+  {
+    "name": "iaskspider/2.0",
+    "operator": "iAsk",
+    "category": "other",
+    "respectsRobotsTxt": false,
+    "purpose": "Crawls sites to provide answers to user queries.",
+    "description": "Used to provide answers to user queries."
+  },
+  {
+    "name": "ICC-Crawler",
+    "operator": "NICT",
+    "operatorUrl": "https://nict.go.jp",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "Scrapes data to train and support AI technologies.",
+    "description": "Use the collected data for artificial intelligence technologies; provide data to third parties, including commercial companies; those companies can use the data for their own business."
+  },
+  {
+    "name": "ImagesiftBot",
+    "operator": "ImageSift",
+    "operatorUrl": "https://imagesift.com",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://imagesift.com/about",
+    "purpose": "ImageSiftBot is a web crawler that scrapes the internet for publicly available images to support their suite of web intelligence products",
+    "description": "Once images and text are downloaded from a webpage, ImageSift analyzes this data from the page and stores the information in an index. Their web intelligence products use this index to enable search and retrieval of similar images."
+  },
+  {
+    "name": "imageSpider",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/imagespider"
+  },
+  {
+    "name": "img2dataset",
+    "operator": "img2dataset",
+    "operatorUrl": "https://github.com/rom1504/img2dataset",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "Scrapes images for use in LLMs.",
+    "description": "Downloads large sets of images into datasets for LLM training or other purposes."
+  },
+  {
+    "name": "Instinct",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Instinct is a personal AI agent that uses a phone and computer to complete everyday tasks such as ordering groceries, booking travel, arranging appointments, and communic… More info can be found at https://knownagents.com/agents/instinct"
+  },
+  {
+    "name": "ISSCyberRiskCrawler",
+    "operator": "ISS-Corporate",
+    "operatorUrl": "https://iss-cyber.com",
+    "category": "training",
+    "respectsRobotsTxt": false,
+    "purpose": "Scrapes data to train machine learning models.",
+    "description": "Used to train machine learning based models to quantify cyber risk."
+  },
+  {
+    "name": "kagi-fetcher",
+    "operator": "Kagi that fetches web content to answer user queries through Kagi AI, their suite of AI-powered tools including Assistant, Res…",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "kagi-fetcher is an AI Assistant operated by Kagi that fetches web content to answer user queries through Kagi AI, their suite of AI-powered tools including Assistant, Res… More info can be found at https://knownagents.com/agents/kagi-fetcher"
+  },
+  {
+    "name": "Kangaroo Bot",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Kangaroo Bot is used by the company Kangaroo LLM to download data to train AI models tailored to Australian language and culture. More info can be found at https://knownagents.com/agents/kangaroo-bot"
+  },
+  {
+    "name": "KeenableBot",
+    "operator": "Keenable",
+    "operatorUrl": "https://keenable.ai/",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "KeenableBot is a web crawler operated by Keenable for indexing web content for AI search."
+  },
+  {
+    "name": "Kimi-Agent",
+    "operator": "Moonshot AI that browses websites while carrying out user-directed research and other tasks",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Kimi-Agent is a browser-enabled AI agent operated by Moonshot AI that browses websites while carrying out user-directed research and other tasks. More info can be found at https://knownagents.com/agents/kimi-agent"
+  },
+  {
+    "name": "Kimi-SearchBot",
+    "operator": "Moonshot AI",
+    "operatorUrl": "https://www.moonshot.ai",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://www.kimi.ai/policies/kimi-crawlers",
+    "purpose": "AI Search Crawlers",
+    "description": "Kimi-SearchBot powers Kimi's search features: it analyzes pages for relevance and builds the search index. Documented by Moonshot AI at https://www.kimi.ai/policies/kimi-crawlers"
+  },
+  {
+    "name": "Kimi-User",
+    "operator": "Moonshot AI that fetches web content on behalf of users interacting with Kimi",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Kimi-User is a web crawler operated by Moonshot AI that fetches web content on behalf of users interacting with Kimi. When a user asks Kimi to summarize an article or ans… More info can be found at https://knownagents.com/agents/kimi-user"
+  },
+  {
+    "name": "KimiBot",
+    "operator": "Moonshot AI",
+    "operatorUrl": "https://www.moonshot.ai",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://www.kimi.ai/policies/kimi-crawlers",
+    "purpose": "AI Data Scrapers",
+    "description": "KimiBot crawls content potentially used to train Kimi's foundation models. Documented by Moonshot AI at https://www.kimi.ai/policies/kimi-crawlers"
+  },
+  {
+    "name": "KlaviyoAIBot",
+    "operator": "Klaviyo",
+    "operatorUrl": "https://www.klaviyo.com",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://help.klaviyo.com/hc/en-us/articles/40496146232219",
+    "purpose": "AI Assistants",
+    "description": "KlaviyoAIBot is Klaviyo's web crawler that fetches publicly available pages from domains explicitly connected to user accounts to power the Kai Customer Agent feature. Th… More info can be found at https://knownagents.com/agents/klaviyoaibot"
+  },
+  {
+    "name": "KunatoCrawler",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/kunatocrawler"
+  },
+  {
+    "name": "laion-huggingface-processor",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/laion-huggingface-processor"
+  },
+  {
+    "name": "LAIONDownloader",
+    "operator": "Large-scale Artificial Intelligence Open Network",
+    "operatorUrl": "https://laion.ai/",
+    "category": "training",
+    "respectsRobotsTxt": false,
+    "docsUrl": "https://laion.ai/faq/",
+    "purpose": "AI tools and models for machine learning research.",
+    "description": "LAIONDownloader is a bot by LAION, a non-profit organization that provides datasets, tools and models to liberate machine learning research."
+  },
+  {
+    "name": "LCC",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/lcc"
+  },
+  {
+    "name": "Lightpanda",
+    "operator": "Anyone who downloads the Lightpanda client. Possibly being used by a [Grok-adjacent](https://github.com/lightpanda-io/browser/issues/3156#issuecomment-5217843616) organization's botnet.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Lightpanda is a custom-built headless browser designed for AI and automation."
+  },
+  {
+    "name": "Liner-User",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Liner-User fetches web content for Liner to answer user questions with cited information. More info can be found at https://knownagents.com/agents/liner-user"
+  },
+  {
+    "name": "LinerBot",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "LinerBot is the web crawler used by Liner AI assistant to gather information from academic sources and websites to provide accurate answers with line-by-line source citat… More info can be found at https://knownagents.com/agents/linerbot"
+  },
+  {
+    "name": "Linguee Bot",
+    "operator": "Linguee",
+    "operatorUrl": "https://www.linguee.com",
+    "category": "training",
+    "respectsRobotsTxt": false,
+    "purpose": "AI powered translation service",
+    "description": "Linguee Bot is a web crawler used by Linguee to gather training data for its AI powered translation service."
+  },
+  {
+    "name": "LinkupBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/linkupbot"
+  },
+  {
+    "name": "Manus-User",
+    "operator": "Butterfly Effect, a company based in China",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Manus-User is a browser-enabled AI agent operated by Butterfly Effect, a company based in China. It autonomously navigates websites, interprets content, and carries out m… More info can be found at https://knownagents.com/agents/manus-user"
+  },
+  {
+    "name": "meta-externalagent",
+    "operator": "Meta",
+    "operatorUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "purpose": "Used to train models and improve products.",
+    "description": "\"The Meta-ExternalAgent crawler crawls the web for use cases such as training AI models or improving products by indexing content directly.\""
+  },
+  {
+    "name": "Meta-ExternalAgent",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+    "purpose": "AI Data Scrapers",
+    "description": "Meta-ExternalAgent is a web crawler used by Meta to download training data for its AI models and improve its products by indexing content directly. More info can be found at https://knownagents.com/agents/meta-externalagent"
+  },
+  {
+    "name": "meta-externalfetcher",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": false,
+    "docsUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+    "purpose": "AI Assistants",
+    "description": "meta-externalfetcher is used by Meta to perform user-initiated fetches of individual links from AI assistant product functions. More info can be found at https://knownagents.com/agents/meta-externalfetcher"
+  },
+  {
+    "name": "Meta-ExternalFetcher",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": false,
+    "docsUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+    "purpose": "AI Assistants",
+    "description": "Meta-ExternalFetcher is dispatched by Meta AI products in response to user prompts, when they need to fetch an individual links. More info can be found at https://knownagents.com/agents/meta-externalfetcher"
+  },
+  {
+    "name": "meta-webindexer",
+    "operator": "Meta",
+    "operatorUrl": "https://developers.facebook.com/docs/sharing/webmasters/web-crawlers/",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "As per their documentation, \"The Meta-WebIndexer crawler navigates the web to improve Meta AI search result quality for users. In doing so, Meta analyzes online content to enhance the relevance and accuracy of Meta AI. Allowing Meta-WebIndexer in your robots.txt file helps us cite and link to your content in Meta AI's responses.\""
+  },
+  {
+    "name": "MiniMaxAgent",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "MiniMaxAgent browses and uses online information to complete complex user-directed tasks in MiniMax Agent. More info can be found at https://knownagents.com/agents/minimax-agent"
+  },
+  {
+    "name": "MistralAI-Index",
+    "operator": "Mistral AI",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "purpose": "Indexes web content for Mistral AI's search, used to answer questions in Le Chat. Per Mistral, not used for model training.",
+    "description": "MistralAI-Index is Mistral AI's indexing crawler. It collects web content for Mistral's search index (the source behind Le Chat's answers). Mistral states the content is not used for generative AI training. Documented at https://docs.mistral.ai/robots"
+  },
+  {
+    "name": "MistralAI-Training",
+    "operator": "Mistral AI",
+    "operatorUrl": "https://mistral.ai",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://docs.mistral.ai/robots/",
+    "purpose": "AI Data Scrapers",
+    "description": "MistralAI-Training crawls web content to build training datasets. Documented by Mistral at https://docs.mistral.ai/robots/"
+  },
+  {
+    "name": "MistralAI-User",
+    "operator": "Mistral",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "MistralAI-User is Mistral's AI assistant bot that performs web browsing and data gathering tasks for users in Le Chat, including opening web pages and retrieving informat… More info can be found at https://knownagents.com/agents/mistralai-user"
+  },
+  {
+    "name": "MistralAI-User/1.0",
+    "operator": "Mistral AI",
+    "category": "assistant",
+    "respectsRobotsTxt": true,
+    "purpose": "Takes action based on user prompts.",
+    "description": "MistralAI-User is for user actions in LeChat. When users ask LeChat a question, it may visit a web page to help answer and include a link to the source in its response."
+  },
+  {
+    "name": "MoonshotBot",
+    "operator": "Kimi",
+    "operatorUrl": "https://www.kimi.ai/",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "MoonshotBot is a training crawler.",
+    "description": "MoonshotBot is a training crawler operated by Kimi. Its job is to read public web pages and feed that content into a machine-learning pipeline that trains future versions of the model."
+  },
+  {
+    "name": "Mozilla-Tabstack",
+    "operator": "Mozilla that performs programmatic, AI-driven interactions with web content through Tabstack",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "purpose": "AI Data Providers",
+    "description": "Mozilla-Tabstack is an AI agent operated by Mozilla that performs programmatic, AI-driven interactions with web content through Tabstack. More info can be found at https://knownagents.com/agents/mozilla-tabstack"
+  },
+  {
+    "name": "Muse",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Muse is a personal AI agent created by Meta that uses a web browser and connected apps to complete multi-step tasks such as filling out forms, booking travel, sending ema… More info can be found at https://knownagents.com/agents/muse"
+  },
+  {
+    "name": "MyCentralAIScraperBot",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI data scraper",
+    "description": "Operator and data use is unclear at this time."
+  },
+  {
+    "name": "NagetBot",
+    "operator": "Naget Inc (founded by Chris Samarinas, headquarter in Amherst, Massachusetts)",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI data scraper",
+    "description": "'Naget revolutionizes content discovery through an AI-powered ecosystem that transforms how we generate, organize, share, and discover valuable content.' (https://naget.com/) User-agent string links https://naget.ai/bot which yields 404."
+  },
+  {
+    "name": "nbot",
+    "operator": "NBot",
+    "operatorUrl": "https://nbot.ai",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "NBot uses advanced AI to scan news outlets, industry blogs, newsletters, and social media."
+  },
+  {
+    "name": "netEstate Imprint Crawler",
+    "operator": "netEstate",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "netEstate Imprint Crawler is an AI data scraper operated by netEstate. If you think this is incorrect or can provide additional detail about its purpose, please contact us. More info can be found at https://knownagents.com/agents/netestate-imprint-crawler"
+  },
+  {
+    "name": "newsai",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI data scraper",
+    "description": "User-agent string doen't contain an URL and there multiple sites using the newsai brand."
+  },
+  {
+    "name": "NotebookLM",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "NotebookLM is an AI-powered research and note-taking assistant that helps users synthesize information from their own uploaded sources, such as documents, transcripts, or web content. It can generate summaries, answer questions, and highlight key themes from the materials you provide, acting like a personalized research companion built on Google's Gemini model. NotebookLM fetches source URLs when users add them to their notebooks, enabling the AI to access and analyze those pages for context and insights. More info can be found at https://knownagents.com/agents/google-notebooklm"
+  },
+  {
+    "name": "NovaAct",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "NovaAct is Amazon's browser-using agent for navigating websites and completing multi-step tasks on behalf of users. More info can be found at https://knownagents.com/agents/novaact"
+  },
+  {
+    "name": "OAI-AdsBot",
+    "operator": "OpenAI",
+    "operatorUrl": "https://openai.com",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "Validates and targets ads on ChatGPT.",
+    "description": "OAI-AdsBot visits the landing page of a page submitted as an ad on ChatGPT, to check it against OpenAI's policies and, per OpenAI, to \"determine when it's most relevant to show the ad to users\". OpenAI states it only visits pages submitted as ads and that the data is not used to train foundation models. Documented at https://developers.openai.com/api/docs/bots"
+  },
+  {
+    "name": "OAI-SearchBot",
+    "operator": "OpenAI",
+    "operatorUrl": "https://openai.com",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://platform.openai.com/docs/bots",
+    "purpose": "Search result generation.",
+    "description": "Crawls sites to surface as results in SearchGPT."
+  },
+  {
+    "name": "omgili",
+    "operator": "Webz.io",
+    "operatorUrl": "https://webz.io/",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://webz.io/blog/web-data/what-is-the-omgili-bot-and-why-is-it-crawling-your-website/",
+    "purpose": "Data is sold.",
+    "description": "Crawls sites for APIs used by Hootsuite, Sprinklr, NetBase, and other companies. Data also sold for research purposes or LLM training."
+  },
+  {
+    "name": "omgilibot",
+    "operator": "Webz.io",
+    "operatorUrl": "https://webz.io/",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://web.archive.org/web/20170704003301/http://omgili.com/Crawler.html",
+    "purpose": "Data is sold.",
+    "description": "Legacy user agent initially used for Omgili search engine. Unknown if still used, `omgili` agent still used by Webz.io."
+  },
+  {
+    "name": "OpenAI",
+    "operator": "OpenAI",
+    "operatorUrl": "https://openai.com",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "purpose": "Unclear at this time.",
+    "description": "The purpose of this bot is unclear at this time but it is a member of OpenAI's suite of crawlers."
+  },
+  {
+    "name": "opencode",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "OpenCode is an open-source AI coding agent that helps developers write code from the terminal, IDE, or desktop, supporting multiple LLM providers and local models. More info can be found at https://knownagents.com/agents/opencode"
+  },
+  {
+    "name": "Operator",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Operator is an AI agent created by OpenAI that can use a web browser. It can intelligently navigate and interact with websites to complete multi-step tasks on behalf of a human user. More info can be found at https://knownagents.com/agents/operator"
+  },
+  {
+    "name": "PanguBot",
+    "operator": "the Chinese company Huawei",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "PanguBot is a web crawler operated by the Chinese company Huawei. It's used to download training data for its multimodal LLM (Large Language Model) called PanGu. More info can be found at https://knownagents.com/agents/pangubot"
+  },
+  {
+    "name": "Panscient",
+    "operator": "Panscient",
+    "operatorUrl": "https://panscient.com",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://panscient.com/faq.htm",
+    "purpose": "Data collection and analysis using machine learning and AI.",
+    "description": "Compiles data on businesses and business professionals that is structured using AI and machine learning."
+  },
+  {
+    "name": "panscient.com",
+    "operator": "Panscient",
+    "operatorUrl": "https://panscient.com",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://panscient.com/faq.htm",
+    "purpose": "Data collection and analysis using machine learning and AI.",
+    "description": "Compiles data on businesses and business professionals that is structured using AI and machine learning."
+  },
+  {
+    "name": "Payhawk Invoice Fetching Agent",
+    "operator": "Payhawk that retrieves invoices from supplier websites for users and attaches them to expense records",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "Payhawk Invoice Fetching Agent is a browser agent operated by Payhawk that retrieves invoices from supplier websites for users and attaches them to expense records. More info can be found at https://knownagents.com/agents/payhawk-invoice-fetching-agent"
+  },
+  {
+    "name": "Perplexity-User",
+    "operator": "Perplexity",
+    "operatorUrl": "https://www.perplexity.ai/",
+    "category": "assistant",
+    "respectsRobotsTxt": false,
+    "docsUrl": "https://docs.perplexity.ai/guides/bots",
+    "purpose": "AI Assistants",
+    "description": "Perplexity-User retrieves webpages in response to user requests so Perplexity can answer questions using current information from those pages. More info can be found at https://knownagents.com/agents/perplexity-user"
+  },
+  {
+    "name": "PerplexityBot",
+    "operator": "Perplexity",
+    "operatorUrl": "https://www.perplexity.ai/",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://docs.perplexity.ai/guides/bots",
+    "purpose": "Search result generation.",
+    "description": "Crawls sites to surface as results in Perplexity."
+  },
+  {
+    "name": "PetalBot",
+    "operator": "Huawei",
+    "operatorUrl": "https://huawei.com/",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "purpose": "Used to provide recommendations in Hauwei assistant and AI search services.",
+    "description": "Operated by Huawei to provide search and AI assistant services.",
+    "note": "Huawei's search engine crawler (Petal Search)."
+  },
+  {
+    "name": "PhindBot",
+    "operator": "phind",
+    "operatorUrl": "https://www.phind.com/",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "PhindBot retrieves web pages to support Phind's developer-focused search and answer engine, which uses current web information to answer technical questions. More info can be found at https://knownagents.com/agents/phindbot"
+  },
+  {
+    "name": "Poggio-Citations",
+    "operator": "Poggio, a company that provides AI sales enablement tools for creating tailored narratives, business cases, and account plan…",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Poggio-Citations is a web crawler operated by Poggio, a company that provides AI sales enablement tools for creating tailored narratives, business cases, and account plan… More info can be found at https://knownagents.com/agents/poggio-citations"
+  },
+  {
+    "name": "Poseidon Research Crawler",
+    "operator": "Poseidon Research",
+    "operatorUrl": "https://www.poseidonresearch.com",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI research crawler",
+    "description": "Lab focused on scaling the interpretability research necessary to make better AI systems possible."
+  },
+  {
+    "name": "qodercli",
+    "operator": "Qoder that helps developers build, debug, and modify software from the terminal",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "qodercli is a command-line AI coding agent operated by Qoder that helps developers build, debug, and modify software from the terminal. More info can be found at https://knownagents.com/agents/qodercli"
+  },
+  {
+    "name": "QualifiedBot",
+    "operator": "Qualified",
+    "operatorUrl": "https://www.qualified.com",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "QualifiedBot is Qualified's web crawler that analyzes customer websites to provide contextual information for their AI-powered chatbots and conversational marketing platf… More info can be found at https://knownagents.com/agents/qualifiedbot"
+  },
+  {
+    "name": "Querit-SearchBot",
+    "operator": "Querit that indexes web content for their search API service, which is designed to provide real-time search results for larg…",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "Querit-SearchBot is a web crawler operated by Querit that indexes web content for their search API service, which is designed to provide real-time search results for larg… More info can be found at https://knownagents.com/agents/querit-searchbot"
+  },
+  {
+    "name": "QueritBot",
+    "operator": "Querit, a company providing a search API for large language model integration",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "QueritBot is a web crawler operated by Querit, a company providing a search API for large language model integration. This bot indexes web content to power the real-time … More info can be found at https://knownagents.com/agents/queritbot"
+  },
+  {
+    "name": "QuillBot",
+    "operator": "Quillbot",
+    "operatorUrl": "https://quillbot.com",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Company offers AI detection, writing tools and other services.",
+    "description": "Operated by QuillBot as part of their suite of AI product offerings."
+  },
+  {
+    "name": "quillbot.com",
+    "operator": "Quillbot",
+    "operatorUrl": "https://quillbot.com",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Company offers AI detection, writing tools and other services.",
+    "description": "Operated by QuillBot as part of their suite of AI product offerings."
+  },
+  {
+    "name": "QwenBot",
+    "operator": "Alibaba",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Collects public web content for Alibaba's Qwen (Tongyi Qianwen) large language models.",
+    "description": "QwenBot is a crawler operated by Alibaba to collect public web content for its Qwen (Tongyi Qianwen) large language models. Alibaba also operates TongyiBot."
+  },
+  {
+    "name": "Reflectionbot",
+    "operator": "Reflection",
+    "operatorUrl": "https://reflection.ai/",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "An undocumented crawler whose user agent links to Reflection, a company that builds AI models."
+  },
+  {
+    "name": "SBIntuitionsBot",
+    "operator": "SB Intuitions",
+    "operatorUrl": "https://www.sbintuitions.co.jp/en/",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://www.sbintuitions.co.jp/en/bot/",
+    "purpose": "Uses data gathered in AI development and information analysis.",
+    "description": "AI development and information analysis"
+  },
+  {
+    "name": "Scrapy",
+    "operator": "Zyte",
+    "operatorUrl": "https://www.zyte.com",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "Scrapes data for a variety of uses including training AI.",
+    "description": "\"AI and machine learning applications often need large amounts of quality data, and web data extraction is a fast, efficient way to build structured data sets.\""
+  },
+  {
+    "name": "ScryBot",
+    "operator": "Scry",
+    "operatorUrl": "https://scry.io/",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Used with AI agents to scrape data for answers to queries",
+    "description": "An AI agent companion that allows you to enhance answers by scraping data"
+  },
+  {
+    "name": "SemrushBot-OCOB",
+    "operator": "Semrush",
+    "operatorUrl": "https://www.semrush.com/",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://www.semrush.com/bot/",
+    "purpose": "Crawls your site for ContentShake AI tool.",
+    "description": "Data collected is used for the ContentShake AI tool reports."
+  },
+  {
+    "name": "SemrushBot-SWA",
+    "operator": "Semrush",
+    "operatorUrl": "https://www.semrush.com/",
+    "category": "other",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://www.semrush.com/bot/",
+    "purpose": "Checks URLs on your site for SEO Writing Assistant.",
+    "description": "Data collected is used for the SEO Writing Assistant tool to check if URL is accessible."
+  },
+  {
+    "name": "Shap-User",
+    "operator": "Unclear at this time.",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "Shap-User accesses web content on behalf of users of Parallel Web Systems products. It identifies user-initiated requests rather than automatic web crawling. More info can be found at https://knownagents.com/agents/shap-user"
+  },
+  {
+    "name": "ShapBot",
+    "operator": "Parallel",
+    "operatorUrl": "https://parallel.ai",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://docs.parallel.ai/features/crawler",
+    "purpose": "AI Data Providers",
+    "description": "ShapBot is a web crawler by Parallel that collects and structures web content to power its search, extraction, and deep research APIs, providing AI agents with high-accur… More info can be found at https://knownagents.com/agents/shapbot"
+  },
+  {
+    "name": "Sidetrade indexer bot",
+    "operator": "Sidetrade",
+    "operatorUrl": "https://www.sidetrade.com",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "Extracts data for a variety of uses including training AI.",
+    "description": "AI product training."
+  },
+  {
+    "name": "Spider",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/spider"
+  },
+  {
+    "name": "TavilyBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "TavilyBot is a web crawler by Tavily that indexes and extracts content from billions of pages, providing real-time search, extraction, and research data to ground AI agen… More info can be found at https://knownagents.com/agents/tavilybot"
+  },
+  {
+    "name": "Terra Cotta",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Providers",
+    "description": "Terra Cotta is Ceramic's web crawler that indexes public content to power their web-scale search API for AI and LLMs. More info can be found at https://knownagents.com/agents/terra-cotta"
+  },
+  {
+    "name": "TerraCotta",
+    "operator": "Ceramic AI",
+    "operatorUrl": "https://ceramic.ai/",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://github.com/CeramicTeam/CeramicTerracotta",
+    "purpose": "AI Data Providers",
+    "description": "TerraCotta is Ceramic's web crawler that indexes public content to power their web-scale search API for AI and LLMs. More info can be found at https://knownagents.com/agents/terracotta"
+  },
+  {
+    "name": "Thinkbot",
+    "operator": "Thinkbot",
+    "operatorUrl": "https://www.thinkbot.agency",
+    "category": "other",
+    "respectsRobotsTxt": false,
+    "purpose": "Insights on AI integration and automation.",
+    "description": "Collects data for analysis on AI usage and automation."
+  },
+  {
+    "name": "TikTokSpider",
+    "operator": "ByteDance",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "LLM training.",
+    "description": "Downloads data to train LLMS, as per Bytespider."
+  },
+  {
+    "name": "Timpibot",
+    "operator": "Timpi",
+    "operatorUrl": "https://timpi.io",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "Scrapes data for use in training LLMs.",
+    "description": "Makes data available for training AI models."
+  },
+  {
+    "name": "TongyiBot",
+    "operator": "Alibaba that fetches web content for the Tongyi Qianwen assistant and related Qwen-generated answers",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "TongyiBot is a web crawler operated by Alibaba that fetches web content for the Tongyi Qianwen assistant and related Qwen-generated answers. More info can be found at https://knownagents.com/agents/tongyibot"
+  },
+  {
+    "name": "Trae",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Coding Agents",
+    "description": "Trae is an AI-powered coding agent developed by ByteDance that can understand codebases, fetch web content, and generate code. More info can be found at https://knownagents.com/agents/trae"
+  },
+  {
+    "name": "TwinAgent",
+    "operator": "Twin, a platform that creates automated workers to perform tasks by integrating with APIs and controlling web applications through browser automa…",
+    "category": "assistant",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Agents",
+    "description": "TwinAgent is operated by Twin, a platform that creates automated workers to perform tasks by integrating with APIs and controlling web applications through browser automa… More info can be found at https://knownagents.com/agents/twinagent"
+  },
+  {
+    "name": "UseAI",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "UseAI is a web crawler associated with Use AI, a platform that provides an AI workspace where users can chat with AI models, research the web, and perform various tasks. … More info can be found at https://knownagents.com/agents/useai"
+  },
+  {
+    "name": "VelenPublicWebCrawler",
+    "operator": "Velen Crawler",
+    "operatorUrl": "https://velen.io",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://velen.io",
+    "purpose": "Scrapes data for business data sets and machine learning models.",
+    "description": "\"Our goal with this crawler is to build business datasets and machine learning models to better understand the web.\""
+  },
+  {
+    "name": "WARDBot",
+    "operator": "WEBSPARK",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "WARDBot is an AI data scraper operated by WEBSPARK. It's not currently known to be artificially intelligent or AI-related. If you think that's incorrect or can provide more detail about its purpose, please contact us. More info can be found at https://knownagents.com/agents/wardbot"
+  },
+  {
+    "name": "webzio-extended",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/webzio-extended",
+    "robotsTxtOnly": true
+  },
+  {
+    "name": "Webzio-Extended",
+    "operator": "Unclear at this time.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Data Scrapers",
+    "description": "Webzio-Extended is a web crawler used by Webz.io to maintain a repository of web crawl data that it sells to other companies, including those using it to train AI models. More info can be found at https://knownagents.com/agents/webzio-extended",
+    "robotsTxtOnly": true
+  },
+  {
+    "name": "wpbot",
+    "operator": "QuantumCloud",
+    "operatorUrl": "https://www.quantumcloud.com",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Live chat support and lead generation.",
+    "description": "wpbot is a used to support the functionality of the AI Chatbot for WordPress plugin. It supports the use of customer models, data collection and customer support."
+  },
+  {
+    "name": "WRTNBot",
+    "operator": "Unclear at this time.",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "Undocumented AI Agents",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/wrtnbot"
+  },
+  {
+    "name": "xAI-Grok",
+    "operator": "xAI",
+    "operatorUrl": "https://x.ai/",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "xAI-Grok is an xAI crawler token associated with Grok content collection.",
+    "description": "xAI-Grok is an xAI crawler token associated with Grok content collection. It is classified as training because it performs automated collection rather than a user-triggered fetch."
+  },
+  {
+    "name": "YaK",
+    "operator": "Meltwater",
+    "operatorUrl": "https://www.meltwater.com/en/suite/consumer-intelligence",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "According to the [Meltwater Consumer Intelligence page](https://www.meltwater.com/en/suite/consumer-intelligence) 'By applying AI, data science, and market research expertise to a live feed of global data sources, we transform unstructured data into actionable insights allowing better decision-making'.",
+    "description": "Retrieves data used for Meltwater's AI enabled consumer intelligence suite"
+  },
+  {
+    "name": "YandexAdditional",
+    "operator": "Yandex",
+    "operatorUrl": "https://yandex.ru",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://yandex.ru/support/webmaster/en/search-appearance/fast.html?lang=en",
+    "purpose": "Scrapes/analyzes data for the YandexGPT LLM.",
+    "description": "Retrieves data used for YandexGPT quick answers features.",
+    "note": "Yandex's crawler for AI features; Yandex Search uses YandexBot."
+  },
+  {
+    "name": "YandexAdditionalBot",
+    "operator": "Yandex",
+    "operatorUrl": "https://yandex.ru",
+    "category": "training",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://yandex.ru/support/webmaster/en/search-appearance/fast.html?lang=en",
+    "purpose": "Scrapes/analyzes data for the YandexGPT LLM.",
+    "description": "Retrieves data used for YandexGPT quick answers features.",
+    "note": "Yandex's crawler for AI features; Yandex Search uses YandexBot."
+  },
+  {
+    "name": "YiBot",
+    "operator": "[01.ai](https://01.ai/), an AI company founded by Kai-Fu Lee.",
+    "category": "training",
+    "respectsRobotsTxt": null,
+    "purpose": "This bot crawls the web to gather data and content for indexation and AI model training.",
+    "description": "YiBot/1.0 is an advanced artificial intelligence platform designed to enhance interaction and engagement across various applications. Its architecture allows for seamless integration into websites and applications, providing users with a responsive and intuitive interface."
+  },
+  {
+    "name": "YiyanBot",
+    "operator": "Baidu that fetches web content for the yiyan",
+    "category": "other",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Assistants",
+    "description": "YiyanBot is a web crawler operated by Baidu that fetches web content for the yiyan.baidu.com assistant and related ERNIE-generated answers. More info can be found at https://knownagents.com/agents/yiyanbot"
+  },
+  {
+    "name": "YouBot",
+    "operator": "You",
+    "operatorUrl": "https://about.you.com/youchat/",
+    "category": "search",
+    "respectsRobotsTxt": true,
+    "docsUrl": "https://about.you.com/youbot/",
+    "purpose": "Scrapes data for search engine and LLMs.",
+    "description": "Retrieves data used for You.com web search engine and LLMs."
+  },
+  {
+    "name": "ZanistaBot",
+    "operator": "Unclear at this time.",
+    "category": "search",
+    "respectsRobotsTxt": null,
+    "purpose": "AI Search Crawlers",
+    "description": "Description unavailable from knownagents.com More info can be found at https://knownagents.com/agents/zanistabot"
+  }
+]
