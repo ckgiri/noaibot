@@ -42,6 +42,7 @@ User-agent: PanguBot
 User-agent: Panscient
 User-agent: panscient.com
 User-agent: Scrapy
+User-agent: SunriseTranscriptionReach
 User-agent: Terra Cotta
 User-agent: TerraCotta
 User-agent: TikTokSpider
